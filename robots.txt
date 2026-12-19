@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://eladlshop.vercel.app/sitemap.xml
